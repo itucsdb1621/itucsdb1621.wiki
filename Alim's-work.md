@@ -1,3 +1,6 @@
 ## Milestone 2
 Home page and layout are my work.
 ![Home Page Picture](http://image.prntscr.com/image/4c0086327b5d45f3a7ddaf7c3ae8d67d.png)
+
+Sample activity page
+![Activity Page Image](http://image.prntscr.com/image/13156b50bdd64f4385d5cc3e864c45af.png)
