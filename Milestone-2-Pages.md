@@ -1,1 +1,0 @@
-Milestone 2 pages of itucsdb1621.
