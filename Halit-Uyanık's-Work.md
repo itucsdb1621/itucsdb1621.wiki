@@ -6,11 +6,25 @@ Notification Page link: http://itucsdb1621.mybluemix.net/notification
 
 INSERT
 
-todo
+Insert is called during the picture upload process. Since the notification should come during a change another user makes, I put the insert call inside another teammates app.
+
+Notification page before upload:
+
+![](http://image.prntscr.com/image/b06ed39b86634b2bac51022dba5ce41d.png)
+
+The upload page: (from Alim's work)
+
+![](https://raw.githubusercontent.com/itucsdb1621/itucsdb1621/master/images/alim/m4/first.png)
+
+Result:
+
+![](http://image.prntscr.com/image/4a7ec30edc414451b1d070bc2d0ed56f.png)
 
 SELECT
 
-todo
+Select is used during the wiev call of notification page.
+
+![](http://image.prntscr.com/image/b06ed39b86634b2bac51022dba5ce41d.png)
 
 UPDATE 
 
@@ -28,7 +42,7 @@ DELETE
 
 Used when pressed unfollow button. It removes the respective notification.
 
-http://image.prntscr.com/image/c97ac0efbc434163a578c18f618df4b6.png
+![](http://image.prntscr.com/image/c97ac0efbc434163a578c18f618df4b6.png)
 
 Result:
 
