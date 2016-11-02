@@ -20,7 +20,7 @@ Result:
 
 ![](http://image.prntscr.com/image/4a7ec30edc414451b1d070bc2d0ed56f.png)
 
-SELECT
+# SELECT
 
 Select is used during the wiev call of notification page.
 
