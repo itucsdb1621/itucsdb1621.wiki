@@ -1,10 +1,10 @@
-### Milestone 2
+# Milestone 2
 Notification Page link: http://itucsdb1621.mybluemix.net/notification
 ![](http://image.prntscr.com/image/db851414f176493689f1ab7f726b9620.png)
 
-### Milestone 4
+# Milestone 4
 
-INSERT
+## INSERT
 
 Insert is called during the picture upload process. Since the notification should come during a change another user makes, I put the insert call inside another teammates app.
 
@@ -20,13 +20,13 @@ Result:
 
 ![](http://image.prntscr.com/image/4a7ec30edc414451b1d070bc2d0ed56f.png)
 
-# SELECT
+## SELECT
 
 Select is used during the wiev call of notification page.
 
 ![](http://image.prntscr.com/image/b06ed39b86634b2bac51022dba5ce41d.png)
 
-UPDATE 
+## UPDATE 
 
 Used when pressed the Mark As Read or Mark as Read buttons as shown below.
 
@@ -38,7 +38,7 @@ Result page and after change.
 
 ![](http://image.prntscr.com/image/a1273bed220f499a861e81b39c7e2770.png)
 
-DELETE
+## DELETE
 
 Used when pressed unfollow button. It removes the respective notification.
 
