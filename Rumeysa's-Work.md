@@ -4,13 +4,20 @@
 # Milestone 4
 
 ## Insert Operation
-![](http://image.prntscr.com/image/2d8179941371462ba805aed333f5ee68.png)
-![](http://image.prntscr.com/image/0c9bdd35593c4ccdaeb9d4d593d84fd7.png)
-![](http://image.prntscr.com/image/d4cbf47ab54a428ca16a59eaf8655f11.png)
-![](http://image.prntscr.com/image/45febb83995d450c8df4fd2aa6ce1018.png)
+![Signup Page](http://image.prntscr.com/image/2d8179941371462ba805aed333f5ee68.png)
+![User Information](http://image.prntscr.com/image/0c9bdd35593c4ccdaeb9d4d593d84fd7.png)
+![Registered message](http://image.prntscr.com/image/d4cbf47ab54a428ca16a59eaf8655f11.png)
+![User list](http://image.prntscr.com/image/45febb83995d450c8df4fd2aa6ce1018.png)
 
 ## Select Operation
-
+![Select operation in server.py file that lists the users](http://image.prntscr.com/image/d4601ad963ac4e458d8bcc1175813143.png)
 ## Update Operation
+![Update Page](http://image.prntscr.com/image/663c280bae76493787ac97abec1d5bd2.png)
+![User's new mail address and password](http://image.prntscr.com/image/755055512d734c66b6ac2db92c459786.png)
+![user sunflower with different mail address](http://image.prntscr.com/image/50c795848d8d442d8f83585a6fb81aa9.png)
 
 ## Remove Operation
+![Remove Page](http://image.prntscr.com/image/04102a6c391d4ceb8a75dd9f9cccd5cd.png)
+![The user that will be deleted](http://image.prntscr.com/image/1d16994a7c914e2fb526ff4e609ee4ae.png)
+![Deleted message](http://image.prntscr.com/image/f7ba3575f5b54e2691bfff7fad10f413.png)
+![sunflower is not in the list](http://image.prntscr.com/image/9cd5e382a3044eab8dbbd764b212449d.png)
