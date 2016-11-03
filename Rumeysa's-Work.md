@@ -4,6 +4,7 @@
 # Milestone 4
 
 ## Insert Operation
+![](http://image.prntscr.com/image/f4ee404e6d154f76a354260666776037.png)
 
 ## Select Operation
 
