@@ -50,6 +50,12 @@ Result:
 
 # Milestone 5
 
+All of the links you may need to access during checks:
+
+Home page: http://itucsdb1621.mybluemix.net/
+Bid page: http://itucsdb1621.mybluemix.net/bidPage
+Bid Form: http://itucsdb1621.mybluemix.net/bidForm
+
 ## INSERT
 
 Insert operation is done when a new bid is added to website by a user. New bid form page can be accessed through the 'New Bid' button on main Bid Page.
