@@ -24,3 +24,10 @@ Result
 ![Textarea](https://raw.githubusercontent.com/itucsdb1621/itucsdb1621/master/images/alim/m4/six.png)
 
 ![Result](https://raw.githubusercontent.com/itucsdb1621/itucsdb1621/master/images/alim/m4/seven.png)
+
+
+# Milestone 4
+I defined n-to-n relationship between images and locations table.
+
+Define new locations to images
+![insert](https://raw.githubusercontent.com/itucsdb1621/itucsdb1621/master/images/alim/m5/Screenshot_1.png)
