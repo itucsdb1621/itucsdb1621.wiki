@@ -46,5 +46,6 @@ Update locations (Edit button on timeline)
 
 Filter page (update, delete, select) (insert at images.py) 
 You can reach filter page via a "edit" button on upload page
+
 ![filter](http://image.prntscr.com/image/7f4d9711a6264c28851de549c97b70f3.png)
 
