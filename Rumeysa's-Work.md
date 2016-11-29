@@ -23,6 +23,9 @@
 ![sunflower is not in the list](http://image.prntscr.com/image/9cd5e382a3044eab8dbbd764b212449d.png)
 
 # Milestone5
+## Group Page Appearance
 ![Group Page Appearance](http://image.prntscr.com/image/58a8d4ad1da4412fa0fcf451132b2725.png)
+## Group Members and removing them
 ![Group Members and removing them](http://image.prntscr.com/image/5bb4ac3f082d4033938fce82b35d86ae.png)
+## When the cross next to one member is clicked, the member will be removed.
 ![When the cross next to one member is clicked, the member will be removed.](http://image.prntscr.com/image/c6c2c1a3b5454c5aaac45bb5863f46f8.png)
