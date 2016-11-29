@@ -30,3 +30,10 @@
     Select
 
 ![](http://image.prntscr.com/image/cda47ab2add145e9a7980d337d085d44.png)
+
+## Milestone 5
+
+    Messages, sender and reciever tables are generated. Sender and reciever tables are connecting tables.
+![](http://image.prntscr.com/image/4a14cac79b5244538c478ecd7d671ce7.png)
+
+    ![](http://image.prntscr.com/image/ba8bb331f21a4f8eae1b3667702d1dcc.png)
