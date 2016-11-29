@@ -41,9 +41,10 @@ Locations list Page
 A location
 ![location](http://image.prntscr.com/image/5b1f1bfdb1b54e87b3e036fe50a15c86.png)
 
-Update locations
+Update locations (Edit button on timeline)
 ![updateloc](http://image.prntscr.com/image/ce24763bbd7b40bdbc925d7151c265ed.png)
 
-Filter page (update, delete, select) (insert at images.py)
+Filter page (update, delete, select) (insert at images.py) 
+You can reach filter page via a "edit" button on upload page
 ![filter](http://image.prntscr.com/image/7f4d9711a6264c28851de549c97b70f3.png)
 
